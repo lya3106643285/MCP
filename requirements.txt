@@ -1,0 +1,5 @@
+aiohttp>=3.9.0
+# 可选：用于启动 MCP Server（mcp_paper_audit_server.py）
+mcp>=1.0.0
+# 使用 openai 官方 SDK 以 OpenAI Chat 接口方式调用 Qwen
+openai>=1.0.0
